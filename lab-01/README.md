@@ -54,16 +54,12 @@ Détails : [topologie](architecture/topologie.md) · [plan d'adressage](architec
 | ID | Incident | Couche | Cause |
 |---|---|---|---|
 | [INC-001](incidents/INC-001-passerelle-eteinte.md) | DC01 « Réseau non identifié » | 2 | VM OPNsense arrêtée |
-| [INC-002](incidents/INC-002-kvm-indisponible.md) | VM refusant de démarrer (KVM) | Matériel/firmware | AMD-V bloquée par le firmware |
+| [INC-002](incidents/INC-002-kvm-indisponible.md) | VM refusant de démarrer (KVM) | Matériel/firmware | SVM désactivé par défaut dans le BIOS 1.06 — ✅ résolu (BIOS 1.11)
 | [INC-003](incidents/INC-003-wan-reste-dhcp.md) | WAN OPNsense resté en DHCP | 3 | État en cours ≠ configuration |
 | [INC-004](incidents/INC-004-dns-mauvais-enregistrement.md) | Zone DNS non consultée / mauvais type d'enregistrement | 7 | Enregistrement NS au lieu de A ; client DNS pointant ailleurs |
 | [INC-005](incidents/INC-005-interface-down.md) | `udhcpc` : « Network is down » | 1-2 | Interfaces eth0 et lo désactivées |
 | [INC-006](incidents/INC-006-deny-implicite-opt1.md) | DHCP OK mais aucun ping | 3-4 | Aucune règle sur OPT1 (deny implicite) |
 | [INC-007](incidents/INC-007-pare-feu-windows.md) | DNS OK mais ping DC01 KO | 3 | Pare-feu Windows, ICMP entrant bloqué |
-
-## Limitation connue
-
-La virtualisation matérielle (AMD-V) n'est pas exposée par le firmware du Senza (BIOS 1.06). Les VM tournent en émulation logicielle (TCG). Voir [INC-002](incidents/INC-002-kvm-indisponible.md) et [CHG-002](changes/CHG-002-mise-a-jour-bios.md).
 
 ## Bilan
 

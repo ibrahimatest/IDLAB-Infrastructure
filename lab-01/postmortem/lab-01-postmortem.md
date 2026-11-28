@@ -42,11 +42,11 @@ Réseau segmenté en deux VLAN derrière un firewall OPNsense, avec DNS et DHCP 
 
 | # | Action | Échéance | Statut |
 |---|---|---|---|
-| 1 | CHG-002 : mise à jour BIOS 1.11 | Prochaine session | 📋 |
-| 2 | Si échec : ticket support ARCTIC | Après action 1 | 📋 |
-| 3 | Réactiver KVM sur les VM et démarrer CLIENT01 | Après résolution | 📋 |
-| 4 | Vérifier le renouvellement du bail (28800 s) | Prochaine session | 📋 |
+| 1 | CHG-002 : mise à jour BIOS 1.11 | 25/11/2026 | ✅ |
+| 2 | Si échec : ticket support ARCTIC | — | ➖ Non nécessaire |
+| 3 | Réactiver KVM sur les VM et démarrer CLIENT01 | 25/11/2026 | ✅ KVM réactivé · CLIENT01 reporté (poste de OLD.LOCAL, IDLAB) |
+| 4 | Vérifier le renouvellement du bail (28800 s) | 25/11/2026 | ✅ |
 | 5 | Confirmer l'étendue de la règle ICMP de DC01 | Prochaine session | 📋 |
-| 6 | Phase incidents simulés : mauvais DNS, mauvaise passerelle, DHCP épuisé, port bloqué, APIPA | Après action 1 | 📋 |
+| 6 | Phase incidents simulés : mauvais DNS, mauvaise passerelle, DHCP épuisé, port bloqué, APIPA | IDLAB mois 1 | ➡️ Reportée dans IDLAB |
 | 7 | Resserrer la règle OPT1 | Lab 06 | 📋 |
 | 8 | Étudier un onduleur pour le Senza | — | 💡 |

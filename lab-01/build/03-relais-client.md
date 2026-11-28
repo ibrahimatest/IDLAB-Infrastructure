@@ -24,6 +24,10 @@ CLIENT01 (Windows 11 Entreprise éval., TPM 2.0, UEFI) créé mais non démarrab
 - Client DHCP BusyBox `udhcpc` sur eth0 : discover → offre 10.10.20.100 du serveur 10.10.10.2 → bail obtenu.
 - Bail visible dans la console DHCP de DC01.
 
+Bail renouvelé le 25/11/2026 : **28800 s (8 h)**, conforme à l'étendue. L'ancienne valeur (720000 s) correspondait au bail obtenu avant la correction de la durée.
+
+> CLIENT-LNX01 est un client **éphémère** (Alpine en mode live, sans disque) : interfaces et bail sont à reconfigurer à chaque démarrage (`lo` et `eth0` à activer, puis `udhcpc`).
+
 ## 4. Filtrage
 
 - Règle OPT1 : Pass, IPv4, source *OPT1 net*, destination any — « Lab01 – Users vers tout (temporaire) » ([INC-006](../incidents/INC-006-deny-implicite-opt1.md)).

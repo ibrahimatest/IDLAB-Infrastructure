@@ -6,7 +6,7 @@
 | Date d'origine réelle | 12/11/2026 (installation) |
 | Type | Réel |
 | Priorité | P2 — plateforme en mode dégradé |
-| Statut | 🟠 Contourné — correction définitive en attente ([CHG-002](../changes/CHG-002-mise-a-jour-bios.md)) |
+| Statut | ✅ Résolu le 25/11/2026 par [CHG-002](../changes/CHG-002-mise-a-jour-bios.md) | |
 
 ## Impact
 
