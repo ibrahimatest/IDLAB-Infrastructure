@@ -60,7 +60,9 @@ Attributions :
 | OPNsense (WAN) | 192.168.1.50 | Passerelle amont 192.168.1.254 |
 | OPNsense (VLAN 10 / 20) | 10.10.10.1 / 10.10.20.1 | Passerelles |
 | DC01 → **OLD-DC01** | 10.10.10.2 | DNS, DHCP ; futur contrôleur de OLD.LOCAL (renommage avant promotion) |
-| OLD-FS01, OLD-LNX01, OLD-APP01 | 10.10.10.3 → .30 | À attribuer à la création |
+| OLD-APP01 | 10.10.10.3 / 10.10.10.10 |
+| OLD-FS01 | 10.10.10.11 / 10.10.10.20 |
+| OLD-LNX01 | 10.10.10.21 / 10.10.10.30 |
 
 ## DC-NEW · 10.20.0.0/16
 
